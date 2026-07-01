@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Regalo Especial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="menu">
+        <h1>¡Hola, mi amor! 🧸❤️</h1>
+        <p>Preparé este juego especial para ti. Esquiva los obstáculos saltando para llegar al final.</p>
+        <label for="duration"><b>¿Cuánto tiempo quieres jugar?</b></label><br><br>
+        <select id="duration">
+            <option value="10">10 Segundos (Rápido)</option>
+            <option value="30">30 Segundos (Normal)</option>
+            <option value="60">1 Minuto (¡Un reto!)</option>
+        </select><br>
+        <button onclick="startGame()">¡Empezar a jugar!</button>
+    </div>
+
+    <div id="game-container">
+        <div id="timer">Tiempo: 0s</div>
+        <canvas id="gameCanvas" width="600" height="200"></canvas>
+        <p>Presiona la <b>Barra Espaciadora</b> o <b>Toca la pantalla</b> para saltar.</p>
+    </div>
+
+    <div id="victory-screen">
+        <h1>¡Lo lograste! 🎉❤️</h1>
+        <p>Ganaste mi corazón (otra vez). Te amo muchísimo.</p>
+        
+        <div class="bear-container">
+            <div class="bear-left">🐻</div>
+            <div class="heart">❤️</div>
+            <div class="bear-right">🐻</div>
+        </div>
+
+        <button onclick="resetGame()">Jugar de nuevo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
