@@ -2,34 +2,48 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Un Regalo Especial</title>
+    <title>Un Regalo Especial 🐻❤️</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div id="menu">
-        <h1>¡Hola, mi amor! 🧸❤️</h1>
-        <p>Preparé este juego especial para ti. Esquiva los obstáculos saltando para llegar al final.</p>
+
+    <div id="menu" style="display: block;">
+        <h1>¡Hola, amor! 🧸❤️</h1>
+        <p>Preparé este juego especial para ti. Esquiva los obstáculos saltando para llegar al final mientras recoges los corazones.</p>
         <label for="duration"><b>¿Cuánto tiempo quieres jugar?</b></label><br><br>
         <select id="duration">
             <option value="10">10 Segundos (Rápido)</option>
             <option value="30">30 Segundos (Normal)</option>
-            <option value="60">1 Minuto (¡Un reto!)</option>
+            <option value="60">1 Minuto (Medio)</option>
+            <option value="120">2 Minutos (Largo)</option>
+            <option value="180">3 Minutos (Muy Largo)</option>
         </select><br>
         <button onclick="startGame()">¡Empezar a jugar!</button>
     </div>
 
-    <div id="game-container">
-        <div id="timer">Tiempo: 0s</div>
-        <canvas id="gameCanvas" width="600" height="200"></canvas>
-        <p>Presiona la <b>Barra Espaciadora</b> o <b>Toca la pantalla</b> para saltar.</p>
+    <div id="game-container" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <div id="timer">Tiempo: 0s</div>
+            <div id="heart-counter">♥️ x0</div>
+            <button onclick="exitGame()" class="btn-exit">Salir ↩</button>
+        </div>
+        
+        <div style="position: relative;">
+            <canvas id="gameCanvas" width="600" height="200"></canvas>
+            
+            <div id="game-over-screen" style="display: none;">
+                <h2>¡Oops! Te tropezaste 💔</h2>
+                <p>Presiona la <b>Barra Espaciadora</b> o <b>Toca aquí</b> para intentar de nuevo, mi amor.</p>
+            </div>
+        </div>
+        
+        <p id="game-controls-hint">Presiona la <b>Barra Espaciadora</b> o <b>Toca la pantalla</b> para saltar.</p>
     </div>
 
-    <div id="victory-screen">
+    <div id="victory-screen" style="display: none;">
         <h1>¡Lo lograste! 🎉❤️</h1>
-        <p>Ganaste mi corazón (otra vez). Te amo muchísimo.</p>
+        <p>Ganaste, corazón!. Te amo muchísimo.</p>
         
         <div class="bear-container">
             <div class="bear-left">🐻</div>

@@ -22,8 +22,47 @@ body {
     width: 90%;
 }
 
-#game-container, #victory-screen {
+#menu #game-container, #victory-screen {
     display: none;
+}
+
+#game-over-screen {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 230, 234, 0.9); /* Fondo rosado semitransparente */
+    border-radius: 10px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+#game-over-screen h2 {
+    color: #ff4d6d;
+    margin: 0 0 10px 0;
+}
+
+#heart-counter {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff4d6d;
+}
+
+.btn-exit {
+    background-color: #6c757d !important;
+    padding: 6px 15px !important;
+    font-size: 0.85rem !important;
+    margin: 0 !important;
+}
+
+.btn-exit:hover {
+    background-color: #5a6268 !important;
 }
 
 h1 { color: #ff4d6d; margin-top: 0; }
